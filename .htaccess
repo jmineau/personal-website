@@ -1,6 +1,0 @@
-# Ensure the RewriteEngine is turned on
-RewriteEngine On
-
-# Friendly routes for new key pages
-RewriteRule ^research/?$ /research.php [L]
-RewriteRule ^software/?$ /software.php [L]
