@@ -1,3 +1,3 @@
 # Methane dashboard is still served from CHPC (302 so it can move here later)
-/methane    https://jamesmineau.chpc.utah.edu/methane/        302
-/methane/*  https://jamesmineau.chpc.utah.edu/methane/:splat  302
+/research/methane    https://jamesmineau.chpc.utah.edu/methane/        302
+/research/methane/*  https://jamesmineau.chpc.utah.edu/methane/:splat  302
